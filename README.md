@@ -4,6 +4,13 @@
 
 **🌐 Language / 语言:** **English** · [中文（抽象版）](./README.zh-CN.md)
 
+
+<p align="center">
+  <a href="./assets/senseless-papers-banner.webp"><img src="./assets/senseless-papers-banner.webp" alt="Senseless Papers banner: a raccoon in round glasses and a vest sits at a cluttered desk reviewing a glowing blue 24-node ring model. Stacks of papers, a coffee mug, a desk lamp and a bowl of biscuits surround it. Floating doodles read 0.9500, λ and NaN; a red stamp says 87% APPROVED; a yellow sticky note reads 'just use λ = 0.01'; and a large paw presses a big red button labelled 0.95." width="680" height="383"></a>
+</p>
+
+<p align="center"><sub><b>Fig. 0.</b> The official peer-review process: one (1) raccoon reviewer, one (1) suspiciously large red button labelled <code>0.95</code>, one (1) sticky note that already contains the entire quantum paper's conclusion (<code>just use λ = 0.01</code>), and one (1) paw that should not be allowed near planetary engines. Banner shown at 680 px (source: 1200 px, 143 KB WebP); click to enlarge.</sub></p>
+
 [![Peer Review](https://img.shields.io/badge/peer%20review-a%20raccoon%20with%20a%20stamp-blue)]()
 [![Impact Factor](https://img.shields.io/badge/impact%20factor%20-1-red)]()
 [![Citations](https://img.shields.io/badge/citations-0%20(including%20this%20one)-orange)]()
@@ -80,6 +87,7 @@ The title in Spanish is longer than the abstract of most papers. We are very pro
 ```text
 senseless-papers/
 ├── README.md                          ← the document you are reading, unfortunately
+├── assets/senseless-papers-banner.webp  ← the banner above (143 KB WebP, 1200 px source, shown at 680 px)
 ├── LICENSE                            ← MIT, because even nonsense needs terms
 ├── moss-real-hybrid-agent/            ← PAPER 1: AGI? No. Anxiously safe toaster.
 │   ├── README.md                      ← results, run commands, limitations

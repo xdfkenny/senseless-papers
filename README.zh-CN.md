@@ -4,6 +4,13 @@
 
 **🌐 语言 / Language:** [English](./README.md) · **中文（抽象版）**
 
+
+<p align="center">
+  <a href="./assets/senseless-papers-banner.webp"><img src="./assets/senseless-papers-banner.webp" alt="Senseless Papers 横幅：一只戴圆眼镜、穿马甲的浣熊审稿人坐在堆满论文的桌前，盯着一个发光的蓝色 24 节点环形模型。桌上有咖啡杯、台灯和一碗饼干；空中飘着 0.9500、λ、NaN 的涂鸦；红色印章写着 87% APPROVED；黄色便利贴写着 just use λ = 0.01；一只毛茸茸的大爪子正按向写着 0.95 的巨大红色按钮。" width="680" height="383"></a>
+</p>
+
+<p align="center"><sub><b>图 0。</b>官方审稿现场：一只（1）哈基米审稿人、一个（1）写着 <code>0.95</code> 的大得可疑的红色按钮、一张（1）已经泄露完整篇量子论文结论的黄色便利贴（<code>just use λ = 0.01</code>），以及一只（1）绝对不该靠近行星发动机的毛茸茸大爪子。横幅以 680 px 展示（原图 1200 px，143 KB WebP），点击可放大。</sub></p>
+
 > “我们发表的论文离谱到现实本人都想申请一张限制令。” —— 本仓库宣发语（可能是编的）
 
 欢迎来到 **Senseless Papers**，全球最顶尖的“把段子当真、跑完实验、写成 20 多页 PDF、逐项自动审核、最后拒绝道歉”的预印本平台。
@@ -97,6 +104,7 @@
 senseless-papers/
 ├── README.md                          ← 英文版，就是你点进来大概率看到的那个
 ├── README.zh-CN.md                    ← 你现在看的这个，中文抽象版
+├── assets/senseless-papers-banner.webp ← 上面那张横幅（143 KB WebP，原图 1200 px，页面限制 680 px）
 ├── LICENSE                            ← MIT，废纸也是要讲版权的
 ├── moss-real-hybrid-agent/            ← 论文 1：MOSS？不，是赛博过家家
 │   ├── README.md                      ← 结果、复现命令、局限性（已老实）
