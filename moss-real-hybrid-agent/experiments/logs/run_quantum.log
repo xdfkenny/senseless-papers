@@ -1,0 +1,67 @@
+ideal_shots64  PG-Adam          seed=0 finalJ=0.7274 auc25=0.4212 shots=46336 t=2.04s
+ideal_shots64  PG-Adam          seed=1 finalJ=0.6533 auc25=0.4732 shots=46336 t=1.97s
+ideal_shots64  PG-Adam          seed=2 finalJ=0.7264 auc25=0.3331 shots=46336 t=1.98s
+ideal_shots64  PG-Adam          seed=3 finalJ=0.7268 auc25=0.4101 shots=46336 t=2.00s
+ideal_shots64  PG-Adam          seed=4 finalJ=0.7284 auc25=0.4228 shots=46336 t=2.14s
+ideal_shots64  QNG-exact        seed=0 finalJ=0.7247 auc25=0.6651 shots=46336 t=3.03s
+ideal_shots64  QNG-exact        seed=1 finalJ=0.6539 auc25=0.5904 shots=46336 t=2.94s
+ideal_shots64  QNG-exact        seed=2 finalJ=0.7252 auc25=0.5948 shots=46336 t=2.82s
+ideal_shots64  QNG-exact        seed=3 finalJ=0.7273 auc25=0.6286 shots=46336 t=3.28s
+ideal_shots64  QNG-exact        seed=4 finalJ=0.7259 auc25=0.6611 shots=46336 t=3.14s
+ideal_shots64  QNA-TR           seed=0 finalJ=0.7275 auc25=0.6636 shots=46336 t=5.01s
+ideal_shots64  QNA-TR           seed=1 finalJ=0.6609 auc25=0.5888 shots=46336 t=5.97s
+ideal_shots64  QNA-TR           seed=2 finalJ=0.7266 auc25=0.5330 shots=46336 t=6.47s
+ideal_shots64  QNA-TR           seed=3 finalJ=0.7279 auc25=0.5525 shots=46336 t=6.30s
+ideal_shots64  QNA-TR           seed=4 finalJ=0.7270 auc25=0.6545 shots=46336 t=9.59s
+ideal_shots64  QNG-est-1        seed=0 finalJ=0.7283 auc25=0.6392 shots=1290240 t=25.88s
+ideal_shots64  QNG-est-1        seed=1 finalJ=0.7249 auc25=0.5636 shots=1290240 t=26.84s
+ideal_shots64  QNG-est-1        seed=2 finalJ=0.7276 auc25=0.4551 shots=1290240 t=29.23s
+ideal_shots64  QNG-est-1        seed=3 finalJ=0.7283 auc25=0.5219 shots=1290240 t=31.57s
+ideal_shots64  QNG-est-1        seed=4 finalJ=0.7273 auc25=0.6208 shots=1290240 t=27.97s
+ideal_shots64  QNG-est-5        seed=0 finalJ=0.7279 auc25=0.6238 shots=294912 t=6.09s
+ideal_shots64  QNG-est-5        seed=1 finalJ=0.6519 auc25=0.5669 shots=294912 t=6.05s
+ideal_shots64  QNG-est-5        seed=2 finalJ=0.7281 auc25=0.4781 shots=294912 t=5.50s
+ideal_shots64  QNG-est-5        seed=3 finalJ=0.7277 auc25=0.5075 shots=294912 t=5.46s
+ideal_shots64  QNG-est-5        seed=4 finalJ=0.7282 auc25=0.6212 shots=294912 t=5.89s
+  tomography errors done (230.7s)
+noisy_shots64  PG-Adam          seed=0 finalJ=0.5710 auc25=0.3619 shots=46336 t=2.93s
+noisy_shots64  PG-Adam          seed=1 finalJ=0.5284 auc25=0.4022 shots=46336 t=2.86s
+noisy_shots64  PG-Adam          seed=2 finalJ=0.5723 auc25=0.3031 shots=46336 t=3.47s
+noisy_shots64  PG-Adam          seed=3 finalJ=0.5731 auc25=0.3572 shots=46336 t=3.20s
+noisy_shots64  PG-Adam          seed=4 finalJ=0.5643 auc25=0.3650 shots=46336 t=3.05s
+noisy_shots64  QNG-exact        seed=0 finalJ=0.5724 auc25=0.5315 shots=46336 t=4.03s
+noisy_shots64  QNG-exact        seed=1 finalJ=0.5282 auc25=0.4928 shots=46336 t=5.06s
+noisy_shots64  QNG-exact        seed=2 finalJ=0.5718 auc25=0.4937 shots=46336 t=4.21s
+noisy_shots64  QNG-exact        seed=3 finalJ=0.5283 auc25=0.4632 shots=46336 t=4.03s
+noisy_shots64  QNG-exact        seed=4 finalJ=0.5727 auc25=0.5232 shots=46336 t=4.50s
+noisy_shots64  QNA-TR           seed=0 finalJ=0.5727 auc25=0.5316 shots=46336 t=6.27s
+noisy_shots64  QNA-TR           seed=1 finalJ=0.5282 auc25=0.4911 shots=46336 t=5.51s
+noisy_shots64  QNA-TR           seed=2 finalJ=0.5635 auc25=0.4651 shots=46336 t=6.06s
+noisy_shots64  QNA-TR           seed=3 finalJ=0.5285 auc25=0.4474 shots=46336 t=5.67s
+noisy_shots64  QNA-TR           seed=4 finalJ=0.5732 auc25=0.5224 shots=46336 t=5.81s
+noisy_shots64  QNG-est-1        seed=0 finalJ=0.5728 auc25=0.5196 shots=1290240 t=17.30s
+noisy_shots64  QNG-est-1        seed=1 finalJ=0.5281 auc25=0.4781 shots=1290240 t=17.01s
+noisy_shots64  QNG-est-1        seed=2 finalJ=0.5731 auc25=0.4357 shots=1290240 t=17.50s
+noisy_shots64  QNG-est-1        seed=3 finalJ=0.5283 auc25=0.4156 shots=1290240 t=16.79s
+noisy_shots64  QNG-est-1        seed=4 finalJ=0.5733 auc25=0.5088 shots=1290240 t=12.04s
+noisy_shots64  QNG-est-5        seed=0 finalJ=0.5641 auc25=0.5120 shots=294912 t=4.04s
+noisy_shots64  QNG-est-5        seed=1 finalJ=0.5285 auc25=0.4702 shots=294912 t=3.97s
+noisy_shots64  QNG-est-5        seed=2 finalJ=0.5644 auc25=0.4116 shots=294912 t=4.39s
+noisy_shots64  QNG-est-5        seed=3 finalJ=0.5642 auc25=0.4053 shots=294912 t=4.35s
+noisy_shots64  QNG-est-5        seed=4 finalJ=0.5733 auc25=0.5065 shots=294912 t=4.37s
+  tomography errors done (400.4s)
+Saved /Users/xdfke/Documents/AI project/moss/experiments/results/quantum_results.json (400.4s)
+
+== ideal_shots64
+  PG-Adam          finalJ 0.7124±0.0331 auc25 0.4121 shots 46336 iters 180.0 J@25k 0.6999 J@200k 0.7124
+  QNG-exact        finalJ 0.7114±0.0322 auc25 0.6280 shots 46336 iters 180.0 J@25k 0.7122 J@200k 0.7114
+  QNA-TR           finalJ 0.7140±0.0297 auc25 0.5985 shots 46336 iters 180.0 J@25k 0.7123 J@200k 0.7140
+  QNG-est-1        finalJ 0.7273±0.0014 auc25 0.5601 shots 1290240 iters 180.0 J@25k 0.3759 J@200k 0.7029
+  QNG-est-5        finalJ 0.7128±0.0340 auc25 0.5595 shots 294912 iters 180.0 J@25k 0.6398 J@200k 0.7125
+
+== noisy_shots64
+  PG-Adam          finalJ 0.5618±0.0190 auc25 0.3579 shots 46336 iters 180.0 J@25k 0.5600 J@200k 0.5618
+  QNG-exact        finalJ 0.5547±0.0241 auc25 0.5009 shots 46336 iters 180.0 J@25k 0.5546 J@200k 0.5547
+  QNA-TR           finalJ 0.5532±0.0230 auc25 0.4915 shots 46336 iters 180.0 J@25k 0.5532 J@200k 0.5532
+  QNG-est-1        finalJ 0.5551±0.0246 auc25 0.4716 shots 1290240 iters 180.0 J@25k 0.3561 J@200k 0.5525
+  QNG-est-5        finalJ 0.5589±0.0174 auc25 0.4611 shots 294912 iters 180.0 J@25k 0.5062 J@200k 0.5587

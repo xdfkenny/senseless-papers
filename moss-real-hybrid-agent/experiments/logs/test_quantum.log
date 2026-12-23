@@ -1,0 +1,17 @@
+  ok: projected state has unit trace
+  ok: projected state is PSD
+  ok: projected state is Hermitian
+  ok: tomography recovers rho at 40k shots (p_noise=0.0, err=0.0106)
+  ok: tomography estimate has unit trace
+  ok: tomography recovers rho at 40k shots (p_noise=0.05, err=0.0107)
+  ok: tomography estimate has unit trace
+  ok: estimated QFIM converges (p_noise=0.0, rel err=0.0380)
+  ok: estimated QFIM is PSD
+  ok: estimated QFIM converges (p_noise=0.05, rel err=0.0076)
+  ok: estimated QFIM is PSD
+  ok: analytic policy gradient matches FD (max err 3.45e-11)
+  ok: shot accounting: QFIM every step
+  ok: history has finite J values
+  ok: shot accounting: amortised QFIM (every 5)
+  ok: cumulative shots are non-decreasing
+ALL QUANTUM CHECKS PASSED

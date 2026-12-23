@@ -1,0 +1,111 @@
+=== NOISE SWEEP ===
+p=0.00
+  PG-Adam              J=0.7096 ± 0.0372  AUC25=0.4437 ± 0.0748  lam_end=0.000
+  QNG (lambda=0.05)    J=0.7086 ± 0.0371  AUC25=0.6360 ± 0.0496  lam_end=0.038
+  QNG (lambda=0.30)    J=0.7094 ± 0.0373  AUC25=0.5697 ± 0.0707  lam_end=0.227
+  QNA (proposed)       J=0.7088 ± 0.0368  AUC25=0.6387 ± 0.0450  lam_end=0.166
+p=0.02
+  PG-Adam              J=0.6422 ± 0.0295  AUC25=0.4160 ± 0.0629  lam_end=0.000
+  QNG (lambda=0.05)    J=0.6441 ± 0.0300  AUC25=0.5804 ± 0.0412  lam_end=0.030
+  QNG (lambda=0.30)    J=0.6432 ± 0.0295  AUC25=0.5241 ± 0.0599  lam_end=0.179
+  QNA (proposed)       J=0.6441 ± 0.0301  AUC25=0.5868 ± 0.0391  lam_end=0.148
+p=0.05
+  PG-Adam              J=0.5593 ± 0.0210  AUC25=0.3801 ± 0.0493  lam_end=0.000
+  QNG (lambda=0.05)    J=0.5616 ± 0.0223  AUC25=0.5142 ± 0.0296  lam_end=0.020
+  QNG (lambda=0.30)    J=0.5594 ± 0.0212  AUC25=0.4739 ± 0.0434  lam_end=0.122
+  QNA (proposed)       J=0.5616 ± 0.0223  AUC25=0.5186 ± 0.0291  lam_end=0.083
+p=0.08
+  PG-Adam              J=0.4912 ± 0.0153  AUC25=0.3515 ± 0.0377  lam_end=0.000
+  QNG (lambda=0.05)    J=0.4940 ± 0.0161  AUC25=0.4621 ± 0.0201  lam_end=0.014
+  QNG (lambda=0.30)    J=0.4914 ± 0.0152  AUC25=0.4257 ± 0.0382  lam_end=0.081
+  QNA (proposed)       J=0.4940 ± 0.0161  AUC25=0.4650 ± 0.0195  lam_end=0.059
+p=0.12
+  PG-Adam              J=0.4206 ± 0.0105  AUC25=0.3201 ± 0.0265  lam_end=0.000
+  QNG (lambda=0.05)    J=0.4241 ± 0.0108  AUC25=0.4051 ± 0.0119  lam_end=0.007
+  QNG (lambda=0.30)    J=0.4207 ± 0.0104  AUC25=0.3858 ± 0.0210  lam_end=0.044
+  QNA (proposed)       J=0.4241 ± 0.0108  AUC25=0.4062 ± 0.0116  lam_end=0.034
+
+=== DEPTH SWEEP ===
+L=2
+  PG-Adam              J=0.4085 ± 0.0200  AUC25=0.3102 ± 0.0261  cond_med=0.0
+  QNG (lambda=0.05)    J=0.3888 ± 0.0001  AUC25=0.3642 ± 0.0075  cond_med=37.4
+  QNG (lambda=0.30)    J=0.3890 ± 0.0000  AUC25=0.3512 ± 0.0118  cond_med=8.7
+  QNA (proposed)       J=0.3888 ± 0.0001  AUC25=0.3644 ± 0.0070  cond_med=10.3
+L=3
+  PG-Adam              J=0.5593 ± 0.0209  AUC25=0.3804 ± 0.0480  cond_med=0.0
+  QNG (lambda=0.05)    J=0.5617 ± 0.0221  AUC25=0.5143 ± 0.0289  cond_med=54.2
+  QNG (lambda=0.30)    J=0.5596 ± 0.0210  AUC25=0.4740 ± 0.0415  cond_med=9.8
+  QNA (proposed)       J=0.5617 ± 0.0222  AUC25=0.5193 ± 0.0288  cond_med=13.8
+L=5
+  PG-Adam              J=0.4999 ± 0.0015  AUC25=0.3821 ± 0.0268  cond_med=0.0
+  QNG (lambda=0.05)    J=0.5034 ± 0.0040  AUC25=0.4655 ± 0.0104  cond_med=62.3
+  QNG (lambda=0.30)    J=0.5048 ± 0.0057  AUC25=0.4370 ± 0.0169  cond_med=11.0
+  QNA (proposed)       J=0.5062 ± 0.0038  AUC25=0.4651 ± 0.0084  cond_med=16.1
+L=7
+  PG-Adam              J=0.4480 ± 0.0065  AUC25=0.3732 ± 0.0353  cond_med=0.0
+  QNG (lambda=0.05)    J=0.4493 ± 0.0006  AUC25=0.4280 ± 0.0149  cond_med=78.5
+  QNG (lambda=0.30)    J=0.4509 ± 0.0030  AUC25=0.4110 ± 0.0282  cond_med=14.4
+  QNA (proposed)       J=0.4493 ± 0.0006  AUC25=0.4280 ± 0.0148  cond_med=19.6
+
+=== LOW-SHOT SWEEP ===
+S=4
+  PG-Adam              J=0.5532 ± 0.0190  AUC25=0.3395 ± 0.0656  lam_first=0.000 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    J=0.5566 ± 0.0196  AUC25=0.4692 ± 0.0343  lam_first=0.021 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    J=0.5534 ± 0.0292  AUC25=0.4153 ± 0.0523  lam_first=0.128 lam_end=0.123 eta=0.80
+  QNA (proposed)       J=0.5532 ± 0.0292  AUC25=0.4525 ± 0.0438  lam_first=0.055 lam_end=0.108 eta=1.00
+S=8
+  PG-Adam              J=0.5568 ± 0.0194  AUC25=0.3669 ± 0.0477  lam_first=0.000 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    J=0.5589 ± 0.0203  AUC25=0.5013 ± 0.0268  lam_first=0.021 lam_end=0.021 eta=1.00
+  QNG (lambda=0.30)    J=0.5599 ± 0.0229  AUC25=0.4473 ± 0.0490  lam_first=0.129 lam_end=0.122 eta=0.80
+  QNA (proposed)       J=0.5586 ± 0.0202  AUC25=0.4937 ± 0.0262  lam_first=0.059 lam_end=0.093 eta=1.00
+S=16
+  PG-Adam              J=0.5583 ± 0.0204  AUC25=0.3773 ± 0.0490  lam_first=0.000 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    J=0.5606 ± 0.0217  AUC25=0.5102 ± 0.0268  lam_first=0.021 lam_end=0.021 eta=1.00
+  QNG (lambda=0.30)    J=0.5589 ± 0.0214  AUC25=0.4624 ± 0.0492  lam_first=0.129 lam_end=0.122 eta=0.80
+  QNA (proposed)       J=0.5609 ± 0.0220  AUC25=0.5068 ± 0.0292  lam_first=0.015 lam_end=0.090 eta=1.00
+S=64
+  PG-Adam              J=0.5594 ± 0.0210  AUC25=0.3803 ± 0.0486  lam_first=0.000 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    J=0.5614 ± 0.0225  AUC25=0.5159 ± 0.0280  lam_first=0.021 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    J=0.5594 ± 0.0212  AUC25=0.4753 ± 0.0411  lam_first=0.129 lam_end=0.122 eta=0.80
+  QNA (proposed)       J=0.5615 ± 0.0224  AUC25=0.5209 ± 0.0278  lam_first=0.005 lam_end=0.092 eta=1.00
+
+=== PARITY (vs contiguous main) ===
+  PG-Adam              parity J=0.5645 ± 0.0190 AUC25=0.3417 ± 0.0261 | contig(main) J=0.5620 ± 0.0191 AUC25=0.3567 ± 0.0352
+  QNG (lambda=0.05)    parity J=0.5387 ± 0.0810 AUC25=0.4250 ± 0.0471 | contig(main) J=0.5550 ± 0.0244 AUC25=0.4928 ± 0.0312
+  QNG (lambda=0.30)    parity J=0.5385 ± 0.0818 AUC25=0.3942 ± 0.0341 | contig(main) J=0.5641 ± 0.0199 AUC25=0.4592 ± 0.0407
+  QNA (proposed)       parity J=0.5025 ± 0.0992 AUC25=0.4217 ± 0.0465 | contig(main) J=0.5550 ± 0.0244 AUC25=0.4953 ± 0.0304
+
+=== K=8 TASK ===
+  PG-Adam              J=0.2762 ± 0.0065 AUC25=0.1714 ± 0.0089 best=0.2763 ± 0.0065
+  QNG (lambda=0.05)    J=0.2709 ± 0.0085 AUC25=0.1942 ± 0.0172 best=0.2710 ± 0.0086
+  QNG (lambda=0.30)    J=0.2701 ± 0.0082 AUC25=0.1744 ± 0.0165 best=0.2702 ± 0.0083
+  QNA (proposed)       J=0.2690 ± 0.0111 AUC25=0.1927 ± 0.0181 best=0.2691 ± 0.0113
+
+=== REWARD SHIFT ===
+  PG-Adam              pre=0.5573 ± 0.0171 post0=0.1448 ± 0.0099 final=0.5780 ± 0.0082 postAUC50=0.3439 ± 0.0816
+      recovery=[46, 19, 31, 38, 87] (mean 44.2, 5/5) | lam pre/post/end=0.000/0.000/0.000 | snr pre/post=1.38/4.27
+      J at 79,80,85,90,100,120,150,180: [0.5582, 0.1448, 0.1555, 0.1889, 0.3127, 0.4916, 0.5577, 0.578]
+  QNG (lambda=0.05)    pre=0.5620 ± 0.0192 post0=0.1415 ± 0.0067 final=0.5837 ± 0.0047 postAUC50=0.4890 ± 0.0525
+      recovery=[10, 9, 8, 21, 24] (mean 14.4, 5/5) | lam pre/post/end=0.020/0.020/0.019 | snr pre/post=1.25/6.22
+      J at 79,80,85,90,100,120,150,180: [0.5621, 0.1415, 0.2889, 0.4094, 0.5184, 0.5805, 0.5825, 0.5837]
+  QNG (lambda=0.30)    pre=0.5531 ± 0.0229 post0=0.1480 ± 0.0144 final=0.5841 ± 0.0034 postAUC50=0.4587 ± 0.0794
+      recovery=[35, 12, 11, 25, 11] (mean 18.8, 5/5) | lam pre/post/end=0.121/0.121/0.111 | snr pre/post=1.05/6.44
+      J at 79,80,85,90,100,120,150,180: [0.5533, 0.148, 0.2343, 0.3553, 0.4732, 0.5801, 0.5831, 0.5841]
+  QNA (proposed)       pre=0.5620 ± 0.0192 post0=0.1417 ± 0.0071 final=0.5836 ± 0.0049 postAUC50=0.4897 ± 0.0534
+      recovery=[9, 9, 8, 22, 23] (mean 14.2, 5/5) | lam pre/post/end=0.082/0.023/0.067 | snr pre/post=1.26/5.75
+      J at 79,80,85,90,100,120,150,180: [0.5621, 0.1417, 0.2926, 0.4091, 0.5191, 0.58, 0.5835, 0.5836]
+
+=== LAMBDA / KL DIAGNOSTICS PER SCENARIO (QNA) ===
+  noise_sweep p_noise=0.0: J=0.7088 ± 0.0368 lam_first=0.018 lam_end=0.166 eta=0.95 maxKL=0.0296
+  noise_sweep p_noise=0.02: J=0.6441 ± 0.0301 lam_first=0.011 lam_end=0.148 eta=1.00 maxKL=0.0221
+  noise_sweep p_noise=0.05: J=0.5616 ± 0.0223 lam_first=0.007 lam_end=0.083 eta=1.00 maxKL=0.0172
+  noise_sweep p_noise=0.08: J=0.4940 ± 0.0161 lam_first=0.004 lam_end=0.059 eta=1.00 maxKL=0.0130
+  noise_sweep p_noise=0.12: J=0.4241 ± 0.0108 lam_first=0.003 lam_end=0.034 eta=1.00 maxKL=0.0108
+  depth_sweep layers=2: J=0.3888 ± 0.0001 lam_first=0.012 lam_end=0.140 eta=1.00 maxKL=0.0094
+  depth_sweep layers=3: J=0.5617 ± 0.0222 lam_first=0.007 lam_end=0.075 eta=1.00 maxKL=0.0177
+  depth_sweep layers=5: J=0.5062 ± 0.0038 lam_first=0.006 lam_end=0.068 eta=1.00 maxKL=0.0088
+  depth_sweep layers=7: J=0.4493 ± 0.0006 lam_first=0.004 lam_end=0.040 eta=1.00 maxKL=0.0141
+  low_shot_sweep shots=4: J=0.5532 ± 0.0292 lam_first=0.055 lam_end=0.108 eta=1.00 maxKL=0.0184
+  low_shot_sweep shots=8: J=0.5586 ± 0.0202 lam_first=0.059 lam_end=0.093 eta=1.00 maxKL=0.0142
+  low_shot_sweep shots=16: J=0.5609 ± 0.0220 lam_first=0.015 lam_end=0.090 eta=1.00 maxKL=0.0171
+  low_shot_sweep shots=64: J=0.5615 ± 0.0224 lam_first=0.005 lam_end=0.092 eta=1.00 maxKL=0.0175

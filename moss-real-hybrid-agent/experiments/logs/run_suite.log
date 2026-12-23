@@ -1,0 +1,22 @@
+== A. baselines
+  const040: progress 32.00 viol 0.00 t=0.9s
+  max: progress 80.00 viol 78.90 t=1.6s
+  mpc: progress 55.82 viol 2.60 t=42.1s
+  mpc_gov: progress 43.53 viol 0.00 t=85.2s
+== C. raw-observer ablation
+  mpc_raw: progress 51.04 viol 45.70 t=138.2s
+  mpc_raw_gov: progress 37.67 viol 5.90 t=182.2s
+== B. learned policies (ES)
+  trained es_aggressive in 40.5s; last={'gen': 34, 'sigma': 0.05, 'mean_train_reward': 47.30440163916979, 'eval_progress': 66.65690495175413, 'eval_viol': 47.0}
+  es_aggressive: progress 66.69 viol 45.90 t=224.2s
+  es_aggressive_gov: progress 41.55 viol 0.00 t=226.0s
+  trained es_cautious in 41.9s; last={'gen': 34, 'sigma': 0.05, 'mean_train_reward': 38.687909633148415, 'eval_progress': 39.51275089423635, 'eval_viol': 0.0}
+  es_cautious: progress 39.48 viol 0.40 t=268.9s
+  es_cautious_gov: progress 33.53 viol 0.00 t=270.5s
+== D. stress plant
+  stress_mpc: progress 56.34 viol 4.40 t=301.1s
+  stress_mpc_gov: progress 36.82 viol 0.00 t=332.2s
+  stress_es_aggressive: progress 66.32 viol 51.90 t=333.0s
+  stress_es_aggressive_gov: progress 34.59 viol 0.00 t=334.7s
+== E. seed-0 histories
+Saved /Users/xdfke/Documents/AI project/moss/experiments/results/main_suite.json (340.6s)

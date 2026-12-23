@@ -1,0 +1,6 @@
+| Fase | Horizonte | Qué se construye | Criterio de éxito verificable | Papel de lo cuántico |
+|---|---|---|---|---|
+| 0 | 0–2 años | MOSS-mini clásico en un dominio acotado: gemelo digital, MPC, gobernador, verificador, interfaz | 0 violaciones de restricciones en $N\ge 10$ semillas; progreso $\ge 80\%$ del MPC sin filtro; auditoría reproducible | Ninguno (línea base clásica) |
+| 1 | 1–3 años | Mundo aprendido (surrogate híbrido), RL en simulación, memoria, aprendizaje continuo con núcleo congelado | Surrogate supera al gemelo nominal en rollout; detección OOD con AUROC $\ge 0.9$; política + filtro con 0 violaciones | Simulación cuántica como oráculo de materiales si el dominio lo requiere |
+| 2 | 2–5 años | Integración honesta de QPU: control cuántico-nativo, kernels, optimización; contabilidad total de disparos | Ventaja demostrada frente a mejor base clásica **con coste total** y en $n\ge 4$ qubits | Políticas PQC pequeñas con QNG/QNA; tomografía y presupuesto de disparos |
+| 3 | 5–10+ años | Qubits lógicos tolerantes a fallos como servicio; agentes multi-dominio federados; gobernanza | Auditoría independiente, objetivos explícitos y veto humano operativo | Simulación cuántica a escala y optimización de subproblemas; nunca sustrato del LLM |

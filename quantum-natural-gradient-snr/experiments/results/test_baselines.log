@@ -1,0 +1,4 @@
+CFIM FIM norm: 1.9722 | QFIM norm: 2.5549
+CFIM steps lam: [0.0466, 0.0511, 0.055]
+Cosine eta: [1.0, 0.868, 0.55, 0.232, 0.1]
+BASELINES REGRESSION CHECK PASSED

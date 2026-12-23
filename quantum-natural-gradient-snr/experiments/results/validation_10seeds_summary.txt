@@ -1,0 +1,56 @@
+10-seed validation (mean over seeds 0..9)
+
+=== ideal_shots64 ===
+method                   AUC25    Jfinal      J@25
+PG-Adam                 0.3996    0.7200    0.5331
+QNG lam=0.001           0.6222    0.7198    0.7113
+QNG lam=0.005           0.6222    0.7121    0.7116
+QNG lam=0.02            0.6159    0.7195    0.7116
+QNG lam=0.05            0.6045    0.7124    0.7111
+CFIM lam=0.20           0.4907    0.7201    0.6558
+QNA-TR legacy           0.6048    0.7124    0.7110
+QNA-v2 debiased         0.6197    0.7200    0.7121
+
+=== noisy_shots64 ===
+method                   AUC25    Jfinal      J@25
+PG-Adam                 0.3498    0.5665    0.4389
+QNG lam=0.001           0.5054    0.5623    0.5600
+QNG lam=0.005           0.5034    0.5623    0.5600
+QNG lam=0.02            0.5007    0.5587    0.5563
+QNG lam=0.05            0.4972    0.5587    0.5563
+CFIM lam=0.20           0.4790    0.5673    0.5630
+QNA-TR legacy           0.5004    0.5587    0.5558
+QNA-v2 debiased         0.5021    0.5623    0.5592
+
+=== noisy_exact ===
+method                   AUC25    Jfinal      J@25
+PG-Adam                 0.3514    0.5672    0.4434
+QNG lam=0.001           0.5053    0.5670    0.5610
+QNG lam=0.005           0.5041    0.5634    0.5574
+QNG lam=0.02            0.5028    0.5590    0.5573
+QNG lam=0.05            0.4991    0.5590    0.5572
+CFIM lam=0.20           0.4804    0.5676    0.5630
+QNA-TR legacy           0.5041    0.5634    0.5574
+QNA-v2 debiased         0.5041    0.5634    0.5574
+
+=== parity_task ===
+method                   AUC25    Jfinal      J@25
+PG-Adam                 0.3434    0.5693    0.4149
+QNG lam=0.001           0.4415    0.5512    0.5137
+QNG lam=0.005           0.4408    0.5511    0.5136
+QNG lam=0.02            0.4420    0.5739    0.5298
+QNG lam=0.05            0.4452    0.5564    0.5267
+CFIM lam=0.20           0.4131    0.5609    0.5101
+QNA-TR legacy           0.4433    0.5385    0.5270
+QNA-v2 debiased         0.4402    0.5557    0.5135
+
+=== low_shot_s4 ===
+method                   AUC25    Jfinal      J@25
+PG-Adam                 0.3420    0.5523    0.4192
+QNG lam=0.001           0.4654    0.5623    0.5413
+QNG lam=0.005           0.4670    0.5629    0.5496
+QNG lam=0.02            0.4649    0.5620    0.5469
+QNG lam=0.05            0.4603    0.5583    0.5423
+CFIM lam=0.20           0.4211    0.5654    0.5299
+QNA-TR legacy           0.4366    0.5587    0.5208
+QNA-v2 debiased         0.4647    0.5631    0.5463

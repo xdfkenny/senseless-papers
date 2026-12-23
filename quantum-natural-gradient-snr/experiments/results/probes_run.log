@@ -1,0 +1,18 @@
+Launching 17 probes...
+{'kind': 'k8', 'label': 'K8 L3 PG-Adam 600 (seed0)', 'L': 3, 'seed': 0, 'final_J': 0.27690687528949626, 'best_J': 0.2771389081039729, 'J_at_160': 0.2766817667879214}
+{'kind': 'k8', 'label': 'K8 L3 QNA-v2 600 (seed0)', 'L': 3, 'seed': 0, 'final_J': 0.277135477392729, 'best_J': 0.2771659865438337, 'J_at_160': 0.27683113721606817}
+{'kind': 'k8', 'label': 'K8 L3 QNG .005 600 (seed0)', 'L': 3, 'seed': 0, 'final_J': 0.2771400085742801, 'best_J': 0.2771708636169127, 'J_at_160': 0.27690686527799985}
+{'kind': 'k8', 'label': 'K8 L5 PG-Adam 600 (seed0)', 'L': 5, 'seed': 0, 'final_J': 0.29959621502603573, 'best_J': 0.29983210220531276, 'J_at_160': 0.29482005918268084}
+{'kind': 'k8', 'label': 'K8 L5 QNA-v2 600 (seed0)', 'L': 5, 'seed': 0, 'final_J': 0.2996448559789457, 'best_J': 0.2999187345449992, 'J_at_160': 0.29868646883509936}
+{'kind': 'k8', 'label': 'K8 L5 QNG .005 600 (seed0)', 'L': 5, 'seed': 0, 'final_J': 0.2996385488087074, 'best_J': 0.29992625394222094, 'J_at_160': 0.2985726270105019}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 0, 'final_J': 0.3884932827342066, 'best_J': 0.38901099089658875}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 1, 'final_J': 0.4258590391522149, 'best_J': 0.42597713072926147}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 2, 'final_J': 0.42575426484358936, 'best_J': 0.42600203149390026}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 3, 'final_J': 0.4258057497560467, 'best_J': 0.4260102802476398}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 4, 'final_J': 0.42595203578682317, 'best_J': 0.4260162895093607}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 5, 'final_J': 0.4256309939678098, 'best_J': 0.42600797285850783}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 6, 'final_J': 0.38889049853119634, 'best_J': 0.38901767461782033}
+{'kind': 'l2', 'label': 'L2 PG-Adam 300 restart', 'seed': 7, 'final_J': 0.42576752662992284, 'best_J': 0.4259889564737805}
+{'kind': 'l2', 'label': 'L2 PG-Adam 800 (seed0)', 'seed': 0, 'final_J': 0.42580464957316433, 'best_J': 0.42602641343394804}
+{'kind': 'l2', 'label': 'L2 QNA legacy 500 (seed0)', 'seed': 0, 'final_J': 0.38899633267797484, 'best_J': 0.38901765345872874}
+{'kind': 'l2', 'label': 'L2 QNG .005 500 (seed0)', 'seed': 0, 'final_J': 0.38899872195751506, 'best_J': 0.3890176429921532}

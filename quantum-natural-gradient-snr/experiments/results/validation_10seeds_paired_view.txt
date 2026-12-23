@@ -1,0 +1,91 @@
+Paired differences vs QNG lam=0.005 (10 seeds; mean [95% bootstrap CI]; + means method better)
+
+=== ideal_shots64 ===
+  auc_25: QNG lam=0.005 mean=0.6222
+    PG-Adam              diff=-0.2227 [-0.2431,-0.1954] seeds_better=0/10
+    QNG lam=0.001        diff=-0.0001 [-0.0033,+0.0020] seeds_better=8/10
+    QNG lam=0.02         diff=-0.0064 [-0.0107,-0.0027] seeds_better=0/10
+    QNG lam=0.05         diff=-0.0177 [-0.0289,-0.0078] seeds_better=0/10
+    CFIM lam=0.20        diff=-0.1315 [-0.1487,-0.1140] seeds_better=0/10
+    QNA-TR legacy        diff=-0.0174 [-0.0364,-0.0052] seeds_better=0/10
+    QNA-v2 debiased      diff=-0.0025 [-0.0043,-0.0009] seeds_better=2/10
+  final_J: QNG lam=0.005 mean=0.7121
+    PG-Adam              diff=+0.0079 [-0.0003,+0.0231] seeds_better=7/10
+    QNG lam=0.001        diff=+0.0076 [+0.0001,+0.0224] seeds_better=7/10
+    QNG lam=0.02         diff=+0.0073 [-0.0001,+0.0218] seeds_better=8/10
+    QNG lam=0.05         diff=+0.0003 [-0.0002,+0.0007] seeds_better=8/10
+    CFIM lam=0.20        diff=+0.0080 [-0.0006,+0.0230] seeds_better=8/10
+    QNA-TR legacy        diff=+0.0002 [-0.0000,+0.0004] seeds_better=8/10
+    QNA-v2 debiased      diff=+0.0079 [+0.0002,+0.0227] seeds_better=9/10
+
+=== noisy_shots64 ===
+  auc_25: QNG lam=0.005 mean=0.5034
+    PG-Adam              diff=-0.1536 [-0.1705,-0.1342] seeds_better=0/10
+    QNG lam=0.001        diff=+0.0020 [+0.0004,+0.0051] seeds_better=10/10
+    QNG lam=0.02         diff=-0.0027 [-0.0046,-0.0013] seeds_better=0/10
+    QNG lam=0.05         diff=-0.0062 [-0.0085,-0.0041] seeds_better=0/10
+    CFIM lam=0.20        diff=-0.0244 [-0.0340,-0.0134] seeds_better=1/10
+    QNA-TR legacy        diff=-0.0030 [-0.0047,-0.0016] seeds_better=0/10
+    QNA-v2 debiased      diff=-0.0013 [-0.0039,-0.0001] seeds_better=0/10
+  final_J: QNG lam=0.005 mean=0.5623
+    PG-Adam              diff=+0.0042 [-0.0028,+0.0141] seeds_better=4/10
+    QNG lam=0.001        diff=+0.0000 [-0.0000,+0.0000] seeds_better=4/10
+    QNG lam=0.02         diff=-0.0036 [-0.0109,+0.0000] seeds_better=7/10
+    QNG lam=0.05         diff=-0.0036 [-0.0108,+0.0000] seeds_better=7/10
+    CFIM lam=0.20        diff=+0.0050 [-0.0044,+0.0156] seeds_better=4/10
+    QNA-TR legacy        diff=-0.0036 [-0.0108,+0.0000] seeds_better=4/10
+    QNA-v2 debiased      diff=-0.0000 [-0.0000,+0.0000] seeds_better=4/10
+
+=== noisy_exact ===
+  auc_25: QNG lam=0.005 mean=0.5041
+    PG-Adam              diff=-0.1527 [-0.1716,-0.1308] seeds_better=0/10
+    QNG lam=0.001        diff=+0.0012 [+0.0003,+0.0028] seeds_better=9/10
+    QNG lam=0.02         diff=-0.0013 [-0.0023,-0.0001] seeds_better=1/10
+    QNG lam=0.05         diff=-0.0050 [-0.0073,-0.0029] seeds_better=1/10
+    CFIM lam=0.20        diff=-0.0237 [-0.0357,-0.0091] seeds_better=1/10
+    QNA-TR legacy        diff=+0.0000 [-0.0000,+0.0000] seeds_better=3/10
+    QNA-v2 debiased      diff=+0.0000 [+0.0000,+0.0000] seeds_better=0/10
+  final_J: QNG lam=0.005 mean=0.5634
+    PG-Adam              diff=+0.0038 [-0.0112,+0.0186] seeds_better=3/10
+    QNG lam=0.001        diff=+0.0036 [-0.0000,+0.0108] seeds_better=8/10
+    QNG lam=0.02         diff=-0.0044 [-0.0132,+0.0000] seeds_better=2/10
+    QNG lam=0.05         diff=-0.0044 [-0.0132,+0.0000] seeds_better=2/10
+    CFIM lam=0.20        diff=+0.0041 [-0.0054,+0.0166] seeds_better=2/10
+    QNA-TR legacy        diff=+0.0000 [-0.0000,+0.0000] seeds_better=3/10
+    QNA-v2 debiased      diff=+0.0000 [+0.0000,+0.0000] seeds_better=0/10
+
+=== parity_task ===
+  auc_25: QNG lam=0.005 mean=0.4408
+    PG-Adam              diff=-0.0974 [-0.1264,-0.0647] seeds_better=0/10
+    QNG lam=0.001        diff=+0.0007 [-0.0002,+0.0016] seeds_better=8/10
+    QNG lam=0.02         diff=+0.0012 [-0.0033,+0.0078] seeds_better=3/10
+    QNG lam=0.05         diff=+0.0043 [-0.0065,+0.0214] seeds_better=2/10
+    CFIM lam=0.20        diff=-0.0277 [-0.0529,-0.0006] seeds_better=2/10
+    QNA-TR legacy        diff=+0.0025 [-0.0043,+0.0144] seeds_better=2/10
+    QNA-v2 debiased      diff=-0.0006 [-0.0015,-0.0000] seeds_better=2/10
+  final_J: QNG lam=0.005 mean=0.5511
+    PG-Adam              diff=+0.0181 [-0.0091,+0.0590] seeds_better=5/10
+    QNG lam=0.001        diff=+0.0000 [-0.0001,+0.0003] seeds_better=2/10
+    QNG lam=0.02         diff=+0.0227 [-0.0001,+0.0590] seeds_better=6/10
+    QNG lam=0.05         diff=+0.0053 [-0.0378,+0.0541] seeds_better=5/10
+    CFIM lam=0.20        diff=+0.0098 [-0.0104,+0.0474] seeds_better=1/10
+    QNA-TR legacy        diff=-0.0126 [-0.0378,+0.0000] seeds_better=7/10
+    QNA-v2 debiased      diff=+0.0046 [-0.0001,+0.0140] seeds_better=3/10
+
+=== low_shot_s4 ===
+  auc_25: QNG lam=0.005 mean=0.4670
+    PG-Adam              diff=-0.1250 [-0.1464,-0.1051] seeds_better=0/10
+    QNG lam=0.001        diff=-0.0016 [-0.0094,+0.0046] seeds_better=7/10
+    QNG lam=0.02         diff=-0.0022 [-0.0078,+0.0052] seeds_better=2/10
+    QNG lam=0.05         diff=-0.0067 [-0.0141,+0.0035] seeds_better=1/10
+    CFIM lam=0.20        diff=-0.0460 [-0.0647,-0.0279] seeds_better=1/10
+    QNA-TR legacy        diff=-0.0304 [-0.0433,-0.0161] seeds_better=1/10
+    QNA-v2 debiased      diff=-0.0023 [-0.0069,+0.0045] seeds_better=1/10
+  final_J: QNG lam=0.005 mean=0.5629
+    PG-Adam              diff=-0.0106 [-0.0225,+0.0004] seeds_better=4/10
+    QNG lam=0.001        diff=-0.0006 [-0.0023,+0.0007] seeds_better=3/10
+    QNG lam=0.02         diff=-0.0009 [-0.0025,+0.0006] seeds_better=4/10
+    QNG lam=0.05         diff=-0.0046 [-0.0143,+0.0023] seeds_better=5/10
+    CFIM lam=0.20        diff=+0.0025 [-0.0015,+0.0072] seeds_better=6/10
+    QNA-TR legacy        diff=-0.0042 [-0.0178,+0.0045] seeds_better=5/10
+    QNA-v2 debiased      diff=+0.0002 [-0.0020,+0.0025] seeds_better=7/10

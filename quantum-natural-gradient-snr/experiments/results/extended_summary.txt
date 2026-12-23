@@ -1,0 +1,89 @@
+
+=== noise_sweep ===
+-- p_noise = 0.0
+  PG-Adam              final=0.7096+-0.0372 auc25=0.4437+-0.0748 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.7086+-0.0371 auc25=0.6360+-0.0496 lam_end=0.038 eta=1.00
+  QNG (lambda=0.30)    final=0.7094+-0.0373 auc25=0.5697+-0.0707 lam_end=0.227 eta=0.80
+  QNA (proposed)       final=0.7088+-0.0368 auc25=0.6387+-0.0450 lam_end=0.166 eta=0.95
+-- p_noise = 0.02
+  PG-Adam              final=0.6422+-0.0295 auc25=0.4160+-0.0629 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.6441+-0.0300 auc25=0.5804+-0.0412 lam_end=0.030 eta=1.00
+  QNG (lambda=0.30)    final=0.6432+-0.0295 auc25=0.5241+-0.0599 lam_end=0.179 eta=0.80
+  QNA (proposed)       final=0.6441+-0.0301 auc25=0.5868+-0.0391 lam_end=0.148 eta=1.00
+-- p_noise = 0.05
+  PG-Adam              final=0.5593+-0.0210 auc25=0.3801+-0.0493 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5616+-0.0223 auc25=0.5142+-0.0296 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    final=0.5594+-0.0212 auc25=0.4739+-0.0434 lam_end=0.122 eta=0.80
+  QNA (proposed)       final=0.5616+-0.0223 auc25=0.5186+-0.0291 lam_end=0.083 eta=1.00
+-- p_noise = 0.08
+  PG-Adam              final=0.4912+-0.0153 auc25=0.3515+-0.0377 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.4940+-0.0161 auc25=0.4621+-0.0201 lam_end=0.014 eta=1.00
+  QNG (lambda=0.30)    final=0.4914+-0.0152 auc25=0.4257+-0.0382 lam_end=0.081 eta=0.80
+  QNA (proposed)       final=0.4940+-0.0161 auc25=0.4650+-0.0195 lam_end=0.059 eta=1.00
+-- p_noise = 0.12
+  PG-Adam              final=0.4206+-0.0105 auc25=0.3201+-0.0265 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.4241+-0.0108 auc25=0.4051+-0.0119 lam_end=0.007 eta=1.00
+  QNG (lambda=0.30)    final=0.4207+-0.0104 auc25=0.3858+-0.0210 lam_end=0.044 eta=0.80
+  QNA (proposed)       final=0.4241+-0.0108 auc25=0.4062+-0.0116 lam_end=0.034 eta=1.00
+
+=== depth_sweep ===
+-- layers = 2
+  PG-Adam              final=0.4085+-0.0200 auc25=0.3102+-0.0261 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.3888+-0.0001 auc25=0.3642+-0.0075 lam_end=0.027 eta=1.00
+  QNG (lambda=0.30)    final=0.3890+-0.0000 auc25=0.3512+-0.0118 lam_end=0.160 eta=0.80
+  QNA (proposed)       final=0.3888+-0.0001 auc25=0.3644+-0.0070 lam_end=0.140 eta=1.00
+-- layers = 3
+  PG-Adam              final=0.5593+-0.0209 auc25=0.3804+-0.0480 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5617+-0.0221 auc25=0.5143+-0.0289 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    final=0.5596+-0.0210 auc25=0.4740+-0.0415 lam_end=0.122 eta=0.80
+  QNA (proposed)       final=0.5617+-0.0222 auc25=0.5193+-0.0288 lam_end=0.075 eta=1.00
+-- layers = 5
+  PG-Adam              final=0.4999+-0.0015 auc25=0.3821+-0.0268 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5034+-0.0040 auc25=0.4655+-0.0104 lam_end=0.015 eta=1.00
+  QNG (lambda=0.30)    final=0.5048+-0.0057 auc25=0.4370+-0.0169 lam_end=0.090 eta=0.80
+  QNA (proposed)       final=0.5062+-0.0038 auc25=0.4651+-0.0084 lam_end=0.068 eta=1.00
+-- layers = 7
+  PG-Adam              final=0.4480+-0.0065 auc25=0.3732+-0.0353 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.4493+-0.0006 auc25=0.4280+-0.0149 lam_end=0.009 eta=1.00
+  QNG (lambda=0.30)    final=0.4509+-0.0030 auc25=0.4110+-0.0282 lam_end=0.052 eta=0.80
+  QNA (proposed)       final=0.4493+-0.0006 auc25=0.4280+-0.0148 lam_end=0.040 eta=1.00
+
+=== low_shot_sweep ===
+-- shots = 4
+  PG-Adam              final=0.5532+-0.0190 auc25=0.3395+-0.0656 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5566+-0.0196 auc25=0.4692+-0.0343 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    final=0.5534+-0.0292 auc25=0.4153+-0.0523 lam_end=0.123 eta=0.80
+  QNA (proposed)       final=0.5532+-0.0292 auc25=0.4525+-0.0438 lam_end=0.108 eta=1.00
+-- shots = 8
+  PG-Adam              final=0.5568+-0.0194 auc25=0.3669+-0.0477 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5589+-0.0203 auc25=0.5013+-0.0268 lam_end=0.021 eta=1.00
+  QNG (lambda=0.30)    final=0.5599+-0.0229 auc25=0.4473+-0.0490 lam_end=0.122 eta=0.80
+  QNA (proposed)       final=0.5586+-0.0202 auc25=0.4937+-0.0262 lam_end=0.093 eta=1.00
+-- shots = 16
+  PG-Adam              final=0.5583+-0.0204 auc25=0.3773+-0.0490 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5606+-0.0217 auc25=0.5102+-0.0268 lam_end=0.021 eta=1.00
+  QNG (lambda=0.30)    final=0.5589+-0.0214 auc25=0.4624+-0.0492 lam_end=0.122 eta=0.80
+  QNA (proposed)       final=0.5609+-0.0220 auc25=0.5068+-0.0292 lam_end=0.090 eta=1.00
+-- shots = 64
+  PG-Adam              final=0.5594+-0.0210 auc25=0.3803+-0.0486 lam_end=0.000 eta=0.00
+  QNG (lambda=0.05)    final=0.5614+-0.0225 auc25=0.5159+-0.0280 lam_end=0.020 eta=1.00
+  QNG (lambda=0.30)    final=0.5594+-0.0212 auc25=0.4753+-0.0411 lam_end=0.122 eta=0.80
+  QNA (proposed)       final=0.5615+-0.0224 auc25=0.5209+-0.0278 lam_end=0.092 eta=1.00
+
+=== parity_task ===
+  PG-Adam              final=0.5645+-0.0190 auc25=0.3417+-0.0261
+  QNG (lambda=0.05)    final=0.5387+-0.0810 auc25=0.4250+-0.0471
+  QNG (lambda=0.30)    final=0.5385+-0.0818 auc25=0.3942+-0.0341
+  QNA (proposed)       final=0.5025+-0.0992 auc25=0.4217+-0.0465
+
+=== k8_task ===
+  PG-Adam              final=0.2762+-0.0065 auc25=0.1714+-0.0089
+  QNG (lambda=0.05)    final=0.2709+-0.0085 auc25=0.1942+-0.0172
+  QNG (lambda=0.30)    final=0.2701+-0.0082 auc25=0.1744+-0.0165
+  QNA (proposed)       final=0.2690+-0.0111 auc25=0.1927+-0.0181
+
+=== reward_shift ===
+  PG-Adam              final=0.5780+-0.0082 auc25=0.3815+-0.0424 pre=0.5573 post0=0.1448 post_auc50=0.3439 rec_steps=44.2 (5/5 recovered)
+  QNG (lambda=0.05)    final=0.5837+-0.0047 auc25=0.5157+-0.0232 pre=0.5620 post0=0.1415 post_auc50=0.4890 rec_steps=14.4 (5/5 recovered)
+  QNG (lambda=0.30)    final=0.5841+-0.0034 auc25=0.4621+-0.0446 pre=0.5531 post0=0.1480 post_auc50=0.4587 rec_steps=18.8 (5/5 recovered)
+  QNA (proposed)       final=0.5836+-0.0049 auc25=0.5201+-0.0228 pre=0.5620 post0=0.1417 post_auc50=0.4897 rec_steps=14.2 (5/5 recovered)

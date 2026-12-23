@@ -1,0 +1,27 @@
+
+=== shot_sweep ===
+-- shots=0
+  PG-Adam              final=0.5625+-0.0193 auc25=0.3578+-0.0352
+  QNA (proposed)       final=0.5642+-0.0200 auc25=0.4986+-0.0321
+  QNG (lambda=0.05)    final=0.5554+-0.0245 auc25=0.4944+-0.0318
+  QNG (lambda=0.30)    final=0.5643+-0.0200 auc25=0.4595+-0.0415
+-- shots=16
+  PG-Adam              final=0.5622+-0.0193 auc25=0.3514+-0.0383
+  QNA (proposed)       final=0.5545+-0.0238 auc25=0.4882+-0.0279
+  QNG (lambda=0.05)    final=0.5545+-0.0237 auc25=0.4877+-0.0303
+  QNG (lambda=0.30)    final=0.5636+-0.0197 auc25=0.4452+-0.0465
+-- shots=256
+  PG-Adam              final=0.5623+-0.0192 auc25=0.3569+-0.0348
+  QNA (proposed)       final=0.5554+-0.0245 auc25=0.4965+-0.0325
+  QNG (lambda=0.05)    final=0.5554+-0.0245 auc25=0.4930+-0.0329
+  QNG (lambda=0.30)    final=0.5643+-0.0200 auc25=0.4588+-0.0418
+-- shots=64
+  PG-Adam              final=0.5619+-0.0190 auc25=0.3575+-0.0349
+  QNA (proposed)       final=0.5534+-0.0232 auc25=0.4953+-0.0322
+  QNG (lambda=0.05)    final=0.5551+-0.0245 auc25=0.4912+-0.0346
+  QNG (lambda=0.30)    final=0.5641+-0.0199 auc25=0.4570+-0.0432
+
+=== kappa_ablation ===
+-- shots=64
+  QNA (proposed)       final=0.5534+-0.0232 auc25=0.4953+-0.0322
+  QNA kappa=0.5        final=0.5625+-0.0194 auc25=0.4565+-0.0502

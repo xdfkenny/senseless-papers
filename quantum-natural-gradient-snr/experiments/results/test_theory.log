@@ -1,0 +1,6 @@
+Prop. 1: g^T d* = 1.551429; best of 20000 feasible random directions = 0.940997
+Lemma 2: SNR=4.00, lambda*=0.081250 (grid argmin 0.081227), MSE(lam*)=0.13922729 (grid 0.13922729), MSE(0)=0.14792899
+Corollary 1: recursion after K=200: 6.250000e-03; closed form bound: 6.250000e-03; noise floor: 6.250000e-03
+Ineq. (18b): min eig(A - low) = 7.613e-02, min eig(M^-1 - A) = 1.188e-02
+Damped recursion: tilde_mu=0.1333, after K=1000 delta=3.750000e-02, floor=3.750000e-02
+ALL THEORY CHECKS PASSED

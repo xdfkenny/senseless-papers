@@ -1,0 +1,30 @@
+  ok: expm reproduces a planar rotation
+  ok: expm(0)=I
+  ok: nominal discrete model matches RK4 truth (max diff 4.84e-07)
+  ok: ring stiffness is symmetric
+  ok: ring stiffness rows sum to gamma
+  ok: uniform displacement has zero strain
+  ok: true plant is deterministic for a fixed seed
+  ok: progress q accumulates dt*sum(u)
+  ok: KF covariance is symmetric
+  ok: KF covariance is PSD
+  ok: KF state is finite
+  ok: ADMM solves box-constrained projection
+  ok: MPC plan satisfies tightened constraints (worst 1.70e-04)
+  ok: MPC plan yields positive thrust
+  ok: governor leaves a safe reference untouched
+  ok: governor alpha lies in [0,1]
+  ok: governor output keeps nominal rollout safe (worst -8.85e-05)
+  ok: alpha is near the maximal safe scale
+  ok: linear policy outputs N commands in [0,1]
+  ok: constant 0.40 baseline is safe on seed 0
+  ok: max-thrust baseline violates constraints on seed 0
+  ok: MPC+governor has zero violations on seed 0
+  ok: MPC+governor makes substantial progress
+  ok: MLP backprop layer 0 matches finite differences
+  ok: MLP backprop layer 1 matches finite differences
+  ok: MLP backprop layer 2 matches finite differences
+  ok: AUROC perfect separation is 1
+  ok: AUROC reversed separation is 0
+  ok: AUROC random is 0.5
+ALL CORE CHECKS PASSED

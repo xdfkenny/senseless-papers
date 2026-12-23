@@ -1,0 +1,23 @@
+Generating datasets...
+Data ranges:
+  y: min -0.032, max 0.611, p1 -0.005, p99 0.432
+  w: min -0.138, max 0.584, p1 -0.016, p99 0.353
+  T: min 0.000, max 9.804, p1 0.000, p99 7.441
+  y_test: min -0.029, max 0.598, p1 -0.003, p99 0.440
+  w_test: min -0.108, max 0.474, p1 -0.012, p99 0.363
+  T_test: min 0.000, max 9.609, p1 0.000, p99 7.295
+Training residual ensemble...
+  member 0: final loss 2.6921e-02
+  member 1: final loss 2.3535e-02
+  member 2: final loss 2.4689e-02
+  member 3: final loss 2.6633e-02
+  member 4: final loss 2.5345e-02
+  one-step nominal: {'y_rmse': 0.00024, 'w_rmse': 0.004837, 'T_rmse': 0.042773, 'strain_rmse': 0.000258}
+  one-step hybrid: {'y_rmse': 2.4e-05, 'w_rmse': 0.000487, 'T_rmse': 0.006201, 'strain_rmse': 3.3e-05}
+Rollout evaluation...
+  rollout final horizon strain RMSE nominal/hybrid: 0.0172 0.008132
+Speed benchmark...
+  speed: {'single_plant_ms': 0.242, 'single_surrogate_ms': 0.163, 'single_speedup': 1.485, 'batch_n': 20000, 'batch_surrogate_ms': 196.571, 'batch_per_item_us': 9.829, 'estimated_batch_speedup_vs_single_plant': 24.628}
+Uncertainty / OOD diagnostics...
+  ID score mean 0.000024, OOD score mean 0.000411, AUROC 1.0000, corr(score,err) 0.833, coverage90 ID/OOD 0.824/0.727
+Saved /Users/xdfke/Documents/AI project/moss/experiments/results/surrogate_results.json (8.9s)

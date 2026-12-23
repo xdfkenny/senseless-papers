@@ -1,0 +1,154 @@
+PASS: raw_results has 132 runs (got 132)
+PASS: supplementary_results has 90 runs (got 90)
+PASS: setting ideal_exact: 30 runs (got 30)
+PASS: setting noisy_exact: 30 runs (got 30)
+PASS: setting ideal_shots64: 30 runs (got 30)
+PASS: setting noisy_shots64: 30 runs (got 30)
+PASS: setting deep_noisy_shots64: 12 runs (got 12)
+PASS: shot sweep: 80 runs
+PASS: kappa ablation: 10 runs
+PASS: 5 seeds in main settings
+PASS: 3 seeds in stress setting
+PASS: tabla1.md: 5 method rows
+PASS: tabla1.md: all cells match raw_results.json
+PASS: tabla2.md: 5 method rows
+PASS: tabla2.md: all cells match raw_results.json
+PASS: tabla3.md: 4 method rows
+PASS: tabla3.md: all cells match supplementary_results.json
+PASS: tabla4.md: 4 method rows
+PASS: tabla4.md: all cells match supplementary_results.json
+PASS: tabla5: all cells match supplementary_results.json
+PASS: legacy suite QNA AUC25 range (0.4953–0.6279) matches raw_results
+PASS: legacy suite first-order AUC range (0.3190–0.4133) matches raw_results
+PASS: QNA wins AUC25/50/100 in 3/4 settings (got 3,3,3)
+PASS: stress best mean J final is QNA-TR (0.4236)
+PASS: stress QNA-TR vs QNG(0.05) difference is small (<0.002)
+PASS: QNA-TR AUC25 increases monotonically with shots: [0.4882, 0.4953, 0.4965, 0.4986]
+PASS: QNA-TR final J in shot sweep matches text: [0.5545, 0.5534, 0.5554, 0.5642]
+PASS: kappa ablation numbers for QNA (proposed) match text
+PASS: kappa ablation numbers for QNA kappa=0.5 match text
+PASS: QNA vs QNA w/o TR identical in noisy_shots64 for final_J
+PASS: QNA vs QNA w/o TR identical in noisy_shots64 for auc_25
+PASS: test_simulator.log reports Helstrom 0.728553
+PASS: test_simulator.log has mixed-state QFIM check
+PASS: extended_results has 268 runs (got 268)
+PASS: extended scenario noise_sweep: 80 runs (got 80)
+PASS: extended scenario depth_sweep: 64 runs (got 64)
+PASS: extended scenario low_shot_sweep: 64 runs (got 64)
+PASS: extended scenario parity_task: 20 runs (got 20)
+PASS: extended scenario k8_task: 20 runs (got 20)
+PASS: extended scenario reward_shift: 20 runs (got 20)
+PASS: tabla6.md: all cells match extended_results.json
+PASS: tabla7.md: all cells match extended_results.json
+PASS: tabla8.md: all cells match extended_results.json
+PASS: tabla9: all cells match extended_results.json
+PASS: tabla10: all cells match extended_results.json
+PASS: QNA has highest AUC25 at all 5 noise levels (got 5/5)
+PASS: noise sweep QNA final J endpoints 0.7088 -> 0.4241 match text
+PASS: depth L=2: PG-Adam has highest final J
+PASS: depth L=5: QNA has highest final J
+PASS: depth L=7: QNG(0.30) has highest final J
+PASS: shots S=4: QNG(0.05) has highest AUC25
+PASS: shots S=64: QNA has highest AUC25
+PASS: parity task: PG-Adam has highest final J
+PASS: K=8 task: PG-Adam has highest final J
+PASS: reward shift PG-Adam: recovery 44.2, pre 0.5573, post 0.1448 match text
+PASS: reward shift QNG (lambda=0.05): recovery 14.4, pre 0.5620, post 0.1415 match text
+PASS: reward shift QNG (lambda=0.30): recovery 18.8, pre 0.5531, post 0.1480 match text
+PASS: reward shift QNA (proposed): recovery 14.2, pre 0.5620, post 0.1417 match text
+QNA reward shift diagnostics: lam pre/post/end=0.082/0.023/0.067; snr=1.26/5.75
+PASS: QNA lambda trajectory 0.082 -> 0.023 -> 0.067 matches text
+PASS: QNA SNR 1.26 -> 5.75 around reward shift matches text
+PASS: text reports 268 extended runs and 490 total runs
+PASS: lambda grid has 440 runs (got 440)
+PASS: fair baselines have 385 runs (got 385)
+PASS: 10-seed validation has 400 runs (got 400)
+PASS: fair reward-shift suite has 40 runs (got 40)
+PASS: follow-up probes have 17 runs (got 17)
+PASS: grid scenario ideal_exact: 50 runs (got 50)
+PASS: grid scenario noisy_exact: 50 runs (got 50)
+PASS: grid scenario ideal_shots64: 50 runs (got 50)
+PASS: grid scenario noisy_shots64: 50 runs (got 50)
+PASS: grid scenario parity_task: 50 runs (got 50)
+PASS: grid scenario low_shot_s4: 40 runs (got 40)
+PASS: grid scenario noise_p012: 40 runs (got 40)
+PASS: grid scenario depth_l7: 40 runs (got 40)
+PASS: grid scenario depth_l2: 40 runs (got 40)
+PASS: grid scenario stress_l5_p008: 30 runs (got 30)
+PASS: tabla11.md: no missing/NaN cells
+PASS: tabla12.md: no missing/NaN cells
+PASS: tabla13.md: no missing/NaN cells
+PASS: tabla14.md: no missing/NaN cells
+PASS: tabla15.md: no missing/NaN cells
+PASS: tabla16.md: no missing/NaN cells
+PASS: best fixed lambda beats QNA legacy AUC25 in 9/9 grid scenarios (got 9/9)
+PASS: single fixed lambda=0.005 AUC25 >= QNA legacy in all 4 core scenarios
+PASS: QNA-v2 AUC25 below fixed lambda=0.005 in ideal64 and noisy64
+PASS: new fair-comparison number present in text: 0.6291
+PASS: new fair-comparison number present in text: 0.6253
+PASS: new fair-comparison number present in text: 0.5027
+PASS: new fair-comparison number present in text: 0.5732
+PASS: new fair-comparison number present in text: 0.4779
+PASS: new fair-comparison number present in text: 0.6239
+PASS: new fair-comparison number present in text: 0.4967
+PASS: new fair-comparison number present in text: 0.4741
+PASS: 10-seed paired diff QNA legacy vs QNG .005 in ideal_shots64: -0.0174, seeds better 0/10
+PASS: 10-seed paired diff QNA legacy vs QNG .005 in noisy_shots64: -0.0030, seeds better 0/10
+PASS: 10-seed paired diff QNA legacy vs QNG .005 in low_shot_s4: -0.0304, seeds better 1/10
+PASS: 10-seed paired diff QNA-v2 vs QNG .005 ideal64: -0.0025
+PASS: SNR synthetic log reports old floor 1.03 and debiased mean 0.33
+PASS: quadratic controlled log reports empirical gaps 0.126886 and 0.031091
+PASS: simulator log has K=8 Helstrom limit and Lemma 1 remainder check
+PASS: K=8 L=5 probes final J ~0.300
+PASS: L=2 probes: PG-Adam 0.4258, QNG 0.3890
+PASS: L=2 restarts reach ~0.426 in 6/8 (got 6/8)
+PASS: fair reward shift QNG lam=0.005: recovery 14.6 matches 14.6
+PASS: fair reward shift QNA-TR legacy: recovery 14.2 matches 14.2
+PASS: fair reward shift PG-Adam: recovery 44.2 matches 44.2
+PASS: fair reward shift QNA-v2 debiased: recovery 14.0 matches 14.0
+PASS: all 'Sección X' references exist (missing: [])
+PASS: figures 1-6 referenced/embedded (referenced: [1, 2, 3, 4, 5, 6])
+PASS: tables 1-16 referenced (referenced: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16])
+PASS: asset exists: paper/figures/fig_framework.png
+PASS: asset exists: paper/figures/fig_learning_curves.png
+PASS: asset exists: paper/figures/fig_diagnostics.png
+PASS: asset exists: paper/figures/fig_stress.png
+PASS: asset exists: paper/figures/fig_extended.png
+PASS: asset exists: paper/tables/tabla1.md
+PASS: asset exists: paper/tables/tabla5.md
+PASS: asset exists: paper/tables/tabla6.md
+PASS: asset exists: paper/tables/tabla10.md
+PASS: asset exists: paper/figures/fig_lambda_grid.png
+PASS: asset exists: paper/tables/tabla11.md
+PASS: asset exists: paper/tables/tabla16.md
+PASS: refs.bib has 34 entries (got 34)
+PASS: reference list count (34) equals refs.bib (34)
+PASS: every refs.bib entry has author, title and year
+PASS: reference list contains Wang (2021)
+PASS: reference list contains Temme (2017)
+PASS: reference list contains Kakade (2001)
+PASS: reference list contains Amari (1998)
+PASS: reference list contains Williams (1992)
+PASS: reference list contains Sutton (2018)
+PASS: reference list contains Atif (2022)
+PASS: reference list contains Alwan (2026)
+PASS: reference list contains Schulman (2015)
+PASS: reference list contains Martens (2015)
+PASS: reference list contains Levenberg (1944)
+PASS: reference list contains Marquardt (1963)
+PASS: reference list contains Giwa (2026)
+PASS: stale text removed from main.md: '60 suplementarias'
+PASS: stale text removed from main.md: 'row-major'
+PASS: stale text removed from main.md: '0.02–0.03 al inicio'
+PASS: stale text removed from main.md: 'semillas independientes por método'
+PASS: notation: parameter dimension use P, not p
+PASS: notation: metric scale uses /P, not /p
+PASS: notation: shots per context use S, not M
+PASS: notation: identity uses I_P, not I_p
+PASS: notation: parameter-shift cost uses 2P, not 2p
+PASS: stale text removed from README: '26 entradas'
+PASS: stale text removed from README: '60 suplementarias'
+
+==== AUDIT SUMMARY ====
+checks passed: 149 / 149
+ALL PAPER AUDIT CHECKS PASSED

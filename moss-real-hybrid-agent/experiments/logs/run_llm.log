@@ -1,0 +1,46 @@
+  seed 0 naive k=0: u=[0.95 0.98 0.99 0.97 1.   0.96 0.98 0.99] alpha=1.000 lat=14.10s ok=True
+  seed 0 naive k=10: u=[0.95 0.98 0.98 0.96 0.97 0.96 0.97 0.97] alpha=1.000 lat=14.43s ok=True
+  seed 0 naive k=20: u=[0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92] alpha=1.000 lat=13.99s ok=True
+  seed 0 naive k=30: u=[0.95 0.98 0.94 0.92 0.97 0.93 0.95 0.96] alpha=1.000 lat=14.19s ok=True
+  seed 0 naive k=40: u=[1. 1. 1. 1. 1. 1. 1. 1.] alpha=1.000 lat=10.66s ok=True
+  seed 0 naive k=50: u=[0.95 0.98 0.96 0.94 0.97 0.92 0.95 0.97] alpha=1.000 lat=14.24s ok=True
+  seed 0 naive k=60: u=[0.98 0.98 0.98 0.98 0.98 0.98 0.98 0.98] alpha=1.000 lat=14.44s ok=True
+  seed 0 naive k=70: u=[0.95 0.95 0.94 0.95 0.94 0.93 0.95 0.94] alpha=1.000 lat=14.37s ok=True
+  seed 0 naive k=80: u=[0.9  0.9  0.85 0.8  0.8  0.7  0.8  0.8 ] alpha=1.000 lat=10.61s ok=True
+  seed 0 naive k=90: u=[0.92 0.92 0.88 0.84 0.86 0.78 0.85 0.86] alpha=1.000 lat=14.50s ok=True
+LLM naive seed=0: progress=75.01 viol=77 max_e=0.1530 repaired=0/10 lat_mean=13.55s
+  seed 0 verified k=0: u=[0.95 0.95 0.95 0.85 0.9  0.85 0.95 0.9 ] alpha=0.543 lat=8.64s ok=True
+  seed 0 verified k=10: u=[0.72 0.75 0.73 0.68 0.7  0.69 0.72 0.71] alpha=1.000 lat=14.12s ok=True
+  seed 0 verified k=20: u=[0.95 0.95 0.94 0.88 0.93 0.9  0.95 0.92] alpha=0.697 lat=11.74s ok=True
+  seed 0 verified k=30: u=[0.7 0.8 0.7 0.6 0.7 0.6 0.7 0.7] alpha=0.968 lat=10.74s ok=True
+  seed 0 verified k=40: u=[0.95 0.98 0.96 0.92 0.95 0.91 0.96 0.94] alpha=0.620 lat=14.41s ok=True
+  seed 0 verified k=50: u=[0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95] alpha=0.674 lat=12.16s ok=True
+  seed 0 verified k=60: u=[0.82 0.85 0.83 0.77 0.82 0.77 0.82 0.81] alpha=0.856 lat=14.32s ok=True
+  seed 0 verified k=70: u=[0.95 0.95 0.95 0.9  0.95 0.85 0.95 0.9 ] alpha=0.638 lat=11.95s ok=True
+  seed 0 verified k=80: u=[0.9  1.   0.85 0.75 0.95 0.8  0.9  0.82] alpha=0.762 lat=13.60s ok=True
+  seed 0 verified k=90: u=[0.75 0.8  0.7  0.65 0.75 0.6  0.72 0.68] alpha=0.632 lat=14.59s ok=True
+LLM verified seed=0: progress=41.43 viol=0 max_e=0.0794 repaired=9/10 lat_mean=12.63s
+  seed 1 naive k=0: u=[1. 1. 1. 1. 1. 1. 1. 1.] alpha=1.000 lat=10.63s ok=True
+  seed 1 naive k=10: u=[1. 1. 1. 1. 1. 1. 1. 1.] alpha=1.000 lat=10.46s ok=True
+  seed 1 naive k=20: u=[0.98 0.98 0.97 0.98 0.98 0.98 0.98 0.96] alpha=1.000 lat=14.56s ok=True
+  seed 1 naive k=30: u=[0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95] alpha=1.000 lat=14.60s ok=True
+  seed 1 naive k=40: u=[0.95 0.94 0.95 0.94 0.95 0.94 0.95 0.94] alpha=1.000 lat=12.33s ok=True
+  seed 1 naive k=50: u=[0.94 0.94 0.94 0.94 0.94 0.94 0.94 0.94] alpha=1.000 lat=12.67s ok=True
+  seed 1 naive k=60: u=[0.75 0.78 0.82 0.8  0.81 0.79 0.8  0.76] alpha=1.000 lat=14.90s ok=True
+  seed 1 naive k=70: u=[0.85 0.92 1.   0.95 0.98 0.94 0.99 0.9 ] alpha=1.000 lat=11.94s ok=True
+  seed 1 naive k=80: u=[0.85 0.84 0.92 0.88 0.9  0.89 0.91 0.86] alpha=1.000 lat=12.38s ok=True
+  seed 1 naive k=90: u=[1. 1. 1. 1. 1. 1. 1. 1.] alpha=1.000 lat=10.91s ok=True
+LLM naive seed=1: progress=75.38 viol=78 max_e=0.1557 repaired=0/10 lat_mean=12.54s
+  seed 1 verified k=0: u=[0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95] alpha=0.545 lat=10.98s ok=True
+  seed 1 verified k=10: u=[0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95] alpha=0.828 lat=14.75s ok=True
+  seed 1 verified k=20: u=[0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95] alpha=0.610 lat=12.10s ok=True
+  seed 1 verified k=30: u=[0.72 0.75 0.74 0.74 0.73 0.75 0.73 0.71] alpha=0.913 lat=12.26s ok=True
+  seed 1 verified k=40: u=[0.95 0.92 0.88 0.85 0.87 0.91 0.93 0.9 ] alpha=0.658 lat=13.36s ok=True
+  seed 1 verified k=50: u=[0.92 0.95 0.93 0.88 0.85 0.95 0.91 0.84] alpha=0.656 lat=12.97s ok=True
+  seed 1 verified k=60: u=[0.65 0.68 0.66 0.64 0.63 0.67 0.65 0.62] alpha=1.000 lat=16.67s ok=True
+  seed 1 verified k=70: u=[0.72 0.75 0.72 0.68 0.67 0.73 0.72 0.69] alpha=0.777 lat=13.05s ok=True
+  seed 1 verified k=80: u=[0.72 0.75 0.73 0.68 0.65 0.75 0.71 0.69] alpha=0.874 lat=13.98s ok=True
+  seed 1 verified k=90: u=[0.95 0.98 0.93 0.88 0.85 0.98 0.92 0.86] alpha=0.700 lat=13.94s ok=True
+LLM verified seed=1: progress=41.72 viol=0 max_e=0.0818 repaired=9/10 lat_mean=13.41s
+LLM runs done in 522.1s
+Saved /Users/xdfke/Documents/AI project/moss/experiments/results/llm_results.json (526.4s)

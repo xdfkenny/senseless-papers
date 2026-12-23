@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="640" viewBox="0 0 1400 640" font-family="Helvetica, Arial, sans-serif">
+<rect width="1400" height="640" fill="white"/>
+<rect x="20.00" y="20.00" width="1360.00" height="600.00" fill="#f7f9fc" stroke="#9fb3c8" stroke-width="1.5" opacity="1.0" rx="18"/>
+<text x="42.00" y="54.00" font-size="19" text-anchor="start" fill="#1f3b57" font-weight="bold" font-style="normal">Optimizador clásico QNA-TR (bucle exterior)</text>
+<rect x="55.00" y="85.00" width="440.00" height="450.00" fill="#ffffff" stroke="#1f77b4" stroke-width="2" opacity="1.0" rx="14"/>
+<text x="80.00" y="118.00" font-size="17" text-anchor="start" fill="#1f77b4" font-weight="bold" font-style="normal">Agente cuántico (PQC + mediciones)</text>
+<rect x="78.00" y="135.00" width="394.00" height="60.00" fill="#e8f1fb" stroke="#8fb3d9" stroke-width="1.3" opacity="1.0" rx="8"/>
+<text x="275.00" y="160.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">Contexto cuántico  ρ_c</text>
+<text x="275.00" y="182.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">(estado no ortogonal)</text>
+<rect x="78.00" y="215.00" width="394.00" height="60.00" fill="#e8f1fb" stroke="#8fb3d9" stroke-width="1.3" opacity="1.0" rx="8"/>
+<text x="275.00" y="251.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">Circuito variacional  U(θ)  +  canal ruidoso  E</text>
+<rect x="78.00" y="295.00" width="394.00" height="60.00" fill="#e8f1fb" stroke="#8fb3d9" stroke-width="1.3" opacity="1.0" rx="8"/>
+<text x="275.00" y="320.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">Medición  {Π_a}  →  política de Born</text>
+<text x="275.00" y="342.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">π_θ(a|c) = Tr[Π_a ρ_θ(c)]</text>
+<rect x="78.00" y="375.00" width="394.00" height="60.00" fill="#e8f1fb" stroke="#8fb3d9" stroke-width="1.3" opacity="1.0" rx="8"/>
+<text x="275.00" y="411.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">Recompensa  R(c,a)  →  retorno  J(θ)</text>
+<line x1="275.00" y1="195.00" x2="275.00" y2="215.00" stroke="#1f77b4" stroke-width="1.8" opacity="1.0"/>
+<polygon points="271.00,208.00 279.00,208.00 275.00,215.00" fill="#1f77b4" stroke="none" stroke-width="1" opacity="1.0"/>
+<line x1="275.00" y1="275.00" x2="275.00" y2="295.00" stroke="#1f77b4" stroke-width="1.8" opacity="1.0"/>
+<polygon points="271.00,288.00 279.00,288.00 275.00,295.00" fill="#1f77b4" stroke="none" stroke-width="1" opacity="1.0"/>
+<line x1="275.00" y1="355.00" x2="275.00" y2="375.00" stroke="#1f77b4" stroke-width="1.8" opacity="1.0"/>
+<polygon points="271.00,368.00 279.00,368.00 275.00,375.00" fill="#1f77b4" stroke="none" stroke-width="1" opacity="1.0"/>
+<line x1="274.00" y1="535.00" x2="274.00" y2="514.00" stroke="#d62728" stroke-width="2.2" opacity="1.0"/>
+<polygon points="268.00,521.00 280.00,521.00 274.00,512.00" fill="#d62728" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="292.00" y="560.00" font-size="14" text-anchor="start" fill="#d62728" font-weight="normal" font-style="normal">θ_(k+1)  (nuevos parámetros del circuito)</text>
+<line x1="495.00" y1="165.00" x2="600.00" y2="165.00" stroke="#d62728" stroke-width="2.2" opacity="1.0"/>
+<polygon points="593.00,159.00 593.00,171.00 602.00,165.00" fill="#d62728" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="548.00" y="151.00" font-size="15" text-anchor="middle" fill="#d62728" font-weight="normal" font-style="normal">J(θ), ĝ_k</text>
+<line x1="495.00" y1="405.00" x2="600.00" y2="405.00" stroke="#1f77b4" stroke-width="2.2" opacity="1.0"/>
+<polygon points="593.00,399.00 593.00,411.00 602.00,405.00" fill="#1f77b4" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="548.00" y="390.00" font-size="15" text-anchor="middle" fill="#1f77b4" font-weight="normal" font-style="normal">F^Q, F^π</text>
+<text x="548.00" y="431.00" font-size="13" text-anchor="middle" fill="#1f77b4" font-weight="normal" font-style="normal">(geometría)</text>
+<rect x="620.00" y="95.00" width="720.00" height="92.00" fill="#fff" stroke="#d62728" stroke-width="1.6" opacity="1.0" rx="10"/>
+<text x="980.00" y="127.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">1. Estimar señal y ruido:  ĝ_k,  σ̂_k  (mitades independientes)  →  SNR_k = ||ĝ_k|| / σ̂_k</text>
+<text x="980.00" y="158.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">2. Construir métrica:  M_k = F^Q(θ_k) + κ F^π(θ_k)</text>
+<rect x="620.00" y="205.00" width="720.00" height="98.00" fill="#fff" stroke="#d62728" stroke-width="1.6" opacity="1.0" rx="10"/>
+<text x="980.00" y="236.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">3. Amortiguación adaptativa:  λ_k = s_k [ λ_min + (λ_max − λ_min) / (1 + (SNR_k / s₀)²) ]</text>
+<text x="980.00" y="264.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">4. Dirección natural:  d_k = (M_k + λ_k I)^(-1) ĝ_k</text>
+<text x="980.00" y="289.00" font-size="13" text-anchor="middle" fill="#555" font-weight="normal" font-style="normal">(ascenso máximo por unidad de longitud de Bures/Fisher)</text>
+<rect x="620.00" y="321.00" width="720.00" height="98.00" fill="#fff" stroke="#d62728" stroke-width="1.6" opacity="1.0" rx="10"/>
+<text x="980.00" y="352.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">5. Región de confianza:  η_k = mín{ η_max,  √(2 ε_TR / d_kᵀ F^π d_k),  2√(δ_FS / d_kᵀ F^Q d_k) }</text>
+<text x="980.00" y="382.00" font-size="15" text-anchor="middle" fill="#000" font-weight="normal" font-style="normal">6. Actualización:  θ_(k+1) = θ_k + η_k d_k   (retroceso si KL &gt; ε_TR)</text>
+<line x1="980.00" y1="419.00" x2="980.00" y2="535.00" stroke="#d62728" stroke-width="2.2" opacity="1.0"/>
+<line x1="980.00" y1="535.00" x2="274.00" y2="535.00" stroke="#d62728" stroke-width="2.2" opacity="1.0"/>
+</svg>
