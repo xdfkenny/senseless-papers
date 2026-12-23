@@ -2,6 +2,8 @@
 
 ### *Papeles Sin Sentido* — The world's leading preprint repository for research that should not exist
 
+**🌐 Language / 语言:** **English** · [中文（抽象版）](./README.zh-CN.md)
+
 [![Peer Review](https://img.shields.io/badge/peer%20review-a%20raccoon%20with%20a%20stamp-blue)]()
 [![Impact Factor](https://img.shields.io/badge/impact%20factor%20-1-red)]()
 [![Citations](https://img.shields.io/badge/citations-0%20(including%20this%20one)-orange)]()
@@ -194,3 +196,5 @@ If you take this repository as a serious academic credential, we cannot help you
 ---
 
 *Senseless Papers · ISSN: 0000-0000 · Est. 2026 · Every page is a peer-reviewed cry for help.*
+
+**🌐 Leer en español no existe (todavía); leer en chino abstracto: [README.zh-CN.md](./README.zh-CN.md)**
